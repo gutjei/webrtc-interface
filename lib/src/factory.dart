@@ -1,3 +1,4 @@
+import 'audio_capturer.dart';
 import 'frame_cryptor.dart';
 import 'media_recorder.dart';
 import 'media_stream.dart';
@@ -16,6 +17,8 @@ abstract class RTCFactory {
   Future<RTCRtpCapabilities> getRtpSenderCapabilities(String kind);
 
   Future<RTCRtpCapabilities> getRtpReceiverCapabilities(String kind);
+
+  Future<void> setAudioCaptureOptions(AudioCaptureOptions options);
 
   MediaRecorder mediaRecorder();
 
